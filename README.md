@@ -1,5 +1,7 @@
 # RaftKV
 
+[![tests](https://github.com/priiyanka-b/RaftKV/actions/workflows/tests.yml/badge.svg)](https://github.com/priiyanka-b/RaftKV/actions/workflows/tests.yml) [![license: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+
 A key-value store replicated across several servers with the Raft consensus protocol.
 A write is acknowledged only after a majority of servers have it, so the data survives
 any minority of them crashing.
